@@ -5,7 +5,15 @@
   <link>https://sport10.org/index.html</link>
   <description>Sport10 運動實驗室 最新文章</description>
   <language>zh-TW</language>
-  <lastBuildDate>Fri, 30 Oct 2026 12:00:00 +0800</lastBuildDate>
+  <lastBuildDate>Sun, 29 Nov 2026 12:00:00 +0800</lastBuildDate>
+  <item>
+    <title>謝謝大家今年辦了32場活動</title>
+    <link>https://sport10.org/posts/thanks-32-events-2026.html</link>
+    <guid isPermaLink="true">https://sport10.org/posts/thanks-32-events-2026.html</guid>
+    <pubDate>Sun, 29 Nov 2026 12:00:00 +0800</pubDate>
+    <category>events</category><category>tactical</category>
+    <description>摸東摸西「暖暖蛇」（luā-luā-sô）很難有進步，所以要持續認真。公開活動含 1 場取消，9 個月連續舉辦戰術星期二（2 月至 10 月），涵蓋 7 個地區：台北、新北、台中、…</description>
+  </item>
   <item>
     <title>PRzilla：為 CrossFit 與混合型運動員打造的訓練數據中樞</title>
     <link>https://sport10.org/posts/przilla-crossfit-training-data-hub.html</link>
@@ -157,14 +165,6 @@
     <pubDate>Mon, 20 Apr 2026 10:36:04 +0800</pubDate>
     <category>bitan</category><category>events</category>
     <description>本次為負重行走（rucking）特殊豐富地景路線。距離：約為8.2公里，包含河濱、簡易渡河、山徑、乘坐渡船等。預估耗時2小時30分，總爬升約200米。 ​路線：捷運新店站 -&gt; 新…</description>
-  </item>
-  <item>
-    <title>Meshtastic 用在山搜搜救任務</title>
-    <link>https://sport10.org/posts/meshtastic-in-sar-ops.html</link>
-    <guid isPermaLink="true">https://sport10.org/posts/meshtastic-in-sar-ops.html</guid>
-    <pubDate>Tue, 07 Apr 2026 17:51:18 +0800</pubDate>
-    <category>technology</category>
-    <description>最近一連串關於「跑山獸」和付費山搜的議題，在台灣的網路上討論熱絡。不過在紛紛擾擾之外，科技的發展卻是不停止的日益更新。如何在搜救任務之下，讓人手不足和高齡化的異質搜救團隊，能提升任…</description>
   </item>
 </channel>
 </rss>
