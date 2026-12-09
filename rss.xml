@@ -5,7 +5,15 @@
   <link>https://sport10.org/index.html</link>
   <description>Sport10 運動實驗室 最新文章</description>
   <language>zh-TW</language>
-  <lastBuildDate>Sun, 29 Nov 2026 12:00:00 +0800</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 12:00:00 +0800</lastBuildDate>
+  <item>
+    <title>負重行走（Rucking）的第一堂課</title>
+    <link>https://sport10.org/posts/rucking-album-first-lesson.html</link>
+    <guid isPermaLink="true">https://sport10.org/posts/rucking-album-first-lesson.html</guid>
+    <pubDate>Tue, 08 Dec 2026 12:00:00 +0800</pubDate>
+    <category>tactical</category>
+    <description>負重行走（Rucking）的概念很簡單：背上一個有重量的背包，然後走路。沒有複雜的器材，也不需要健身房。它是軍事與戰術訓練裡最基本的體能項目，同時也很適合一般人，用來鍛鍊心肺、腿力…</description>
+  </item>
   <item>
     <title>謝謝大家今年辦了32場活動</title>
     <link>https://sport10.org/posts/thanks-32-events-2026.html</link>
@@ -157,14 +165,6 @@
     <pubDate>Thu, 23 Apr 2026 17:38:20 +0800</pubDate>
     <category>test</category>
     <description>既之前的 APFT 到 ACFT 然後簡化成 AFT，現在又推出了 CFT（Combat Field Test）。我們來看看有什麼項目。 美國陸軍於2026年4月22日宣布實施全新…</description>
-  </item>
-  <item>
-    <title>[活動] 勞動節水陸 Rucking</title>
-    <link>https://sport10.org/posts/labor-day-2026-rucking.html</link>
-    <guid isPermaLink="true">https://sport10.org/posts/labor-day-2026-rucking.html</guid>
-    <pubDate>Mon, 20 Apr 2026 10:36:04 +0800</pubDate>
-    <category>bitan</category><category>events</category>
-    <description>本次為負重行走（rucking）特殊豐富地景路線。距離：約為8.2公里，包含河濱、簡易渡河、山徑、乘坐渡船等。預估耗時2小時30分，總爬升約200米。 ​路線：捷運新店站 -&gt; 新…</description>
   </item>
 </channel>
 </rss>
