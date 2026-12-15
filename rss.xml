@@ -5,7 +5,15 @@
   <link>https://sport10.org/index.html</link>
   <description>Sport10 運動實驗室 最新文章</description>
   <language>zh-TW</language>
-  <lastBuildDate>Mon, 14 Dec 2026 12:00:00 +0800</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0800</lastBuildDate>
+  <item>
+    <title>體能韌性（Physical Resilience）：如何訓練身體在疲勞中持續運作？</title>
+    <link>https://sport10.org/posts/physical-resilience-fatigue-training.html</link>
+    <guid isPermaLink="true">https://sport10.org/posts/physical-resilience-fatigue-training.html</guid>
+    <pubDate>Tue, 15 Dec 2026 12:00:00 +0800</pubDate>
+    <category>tactical</category>
+    <description>體能訓練通常著重力量、速度與耐力，但當活動時間拉長，或必須連續數日執行任務時，還有一項能力會直接影響整體表現：身體承受疲勞、持續工作並維持運動能力的韌性。</description>
+  </item>
   <item>
     <title>遊騎兵學校的入學體測 RCFA</title>
     <link>https://sport10.org/posts/rcfa-ranger-combat-fitness-assessment.html</link>
@@ -157,14 +165,6 @@
     <pubDate>Wed, 06 May 2026 23:36:29 +0800</pubDate>
     <category>tactical</category>
     <description>之前在 tactical 分類提到了很多負重行走 (rucking) 的技巧和訓練課表。今天發的是過去15個月的記錄分析。負重行走的「遷移性」很好，意思就是登山、健行和進香等有「負…</description>
-  </item>
-  <item>
-    <title>如何在平緩流速中精進你的游泳效率？</title>
-    <link>https://sport10.org/posts/swim-in-river-current.html</link>
-    <guid isPermaLink="true">https://sport10.org/posts/swim-in-river-current.html</guid>
-    <pubDate>Tue, 05 May 2026 11:17:00 +0800</pubDate>
-    <category>swimming</category>
-    <description>在開放水域游泳者的眼中，溪流與河流是截然不同的競技場。不同於歐洲的高山溪谷白浪與巨石，平原河流展現的是一種「沈默的抵抗」。這種水域看似波瀾不驚，實則暗藏穩定的流速，對泳者的體能管理…</description>
   </item>
 </channel>
 </rss>
