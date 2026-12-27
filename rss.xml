@@ -5,7 +5,15 @@
   <link>https://sport10.org/index.html</link>
   <description>Sport10 運動實驗室 最新文章</description>
   <language>zh-TW</language>
-  <lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0800</lastBuildDate>
+  <lastBuildDate>Sun, 27 Dec 2026 12:00:00 +0800</lastBuildDate>
+  <item>
+    <title>碧潭寒流 Swimrun：冷熱適應也是體能訓練的一部分</title>
+    <link>https://sport10.org/posts/bitan-cold-swimrun-adaptation.html</link>
+    <guid isPermaLink="true">https://sport10.org/posts/bitan-cold-swimrun-adaptation.html</guid>
+    <pubDate>Sun, 27 Dec 2026 12:00:00 +0800</pubDate>
+    <category>swimming</category>
+    <description>冷熱適應都是體能訓練的一部分。不過社群媒體影響，許多人遂忘記了自然環境中的運動表現。目前台灣的 #體能訓練 有高度「中產化」和「室內化」的傾向。主要是室內好拍照，而拍照方便，指導了…</description>
+  </item>
   <item>
     <title>體能韌性（Physical Resilience）：如何訓練身體在疲勞中持續運作？</title>
     <link>https://sport10.org/posts/physical-resilience-fatigue-training.html</link>
@@ -157,14 +165,6 @@
     <pubDate>Sun, 10 May 2026 20:50:52 +0800</pubDate>
     <category>running</category><category>tactical</category>
     <description>舒跑杯當負重步行（rucking）來玩。戰術背心乾重 10KG 加長褲，濕度 94% 及背心壓制胸腔呼吸，跟著大隊人馬走，太晚出發跑不太起來，遂放棄原本配速計畫。整體說來逃難景象確…</description>
-  </item>
-  <item>
-    <title>負重行走 Rucking 訓練儀表板</title>
-    <link>https://sport10.org/posts/rucking-performance.html</link>
-    <guid isPermaLink="true">https://sport10.org/posts/rucking-performance.html</guid>
-    <pubDate>Wed, 06 May 2026 23:36:29 +0800</pubDate>
-    <category>tactical</category>
-    <description>之前在 tactical 分類提到了很多負重行走 (rucking) 的技巧和訓練課表。今天發的是過去15個月的記錄分析。負重行走的「遷移性」很好，意思就是登山、健行和進香等有「負…</description>
   </item>
 </channel>
 </rss>

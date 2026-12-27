@@ -97,3 +97,4 @@ footer.site{background:#14452e;color:#d9eadf;border-top:4px solid var(--gold);ma
 @media(prefers-color-scheme:dark){.tag{background:#1f3d2b;color:#a8e6c0}.card{border-top-color:#2f8f5f}.card:nth-child(even){border-top-color:#d96a6a}}
 @media(max-width:600px){.hero{padding:30px 20px 28px}}
 .dd>a b::after{content:" ▾";font-size:11px;color:var(--mut)}
+.photo-narrow{max-width:288px;margin:1.6em auto}.photo-narrow img{display:block;width:100%;height:auto;border-radius:10px}.photo-narrow figcaption{font-size:13px;color:var(--mut);text-align:center;margin-top:6px}
