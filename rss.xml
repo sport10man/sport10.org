@@ -5,7 +5,15 @@
   <link>https://sport10.org/index.html</link>
   <description>Sport10 運動實驗室 最新文章</description>
   <language>zh-TW</language>
-  <lastBuildDate>Tue, 29 Dec 2026 12:00:00 +0800</lastBuildDate>
+  <lastBuildDate>Sat, 02 Jan 2027 12:00:00 +0800</lastBuildDate>
+  <item>
+    <title>Rucking 訓練分析：四天三練的表現與恢復考量</title>
+    <link>https://sport10.org/posts/rucking-4days-3sessions.html</link>
+    <guid isPermaLink="true">https://sport10.org/posts/rucking-4days-3sessions.html</guid>
+    <pubDate>Sat, 02 Jan 2027 12:00:00 +0800</pubDate>
+    <category>tactical</category>
+    <description>三次負重行走紀錄分析：平路速度、山徑爬升與 30 公里耐力，以及恢復管理建議。</description>
+  </item>
   <item>
     <title>從碧潭到災難現場：水陸機動訓練與緊急應變體能</title>
     <link>https://sport10.org/posts/bitan-amphibious-emergency-readiness.html</link>
@@ -157,14 +165,6 @@
     <pubDate>Sat, 30 May 2026 10:53:01 +0800</pubDate>
     <category>tactical</category><category>technology</category>
     <description>在災害應變和搜救協調的領域裡，「態勢感知」（situational awareness）已經是個聽起來非常正確的詞彙。PowerPoint 簡報的標題會寫著「跨域協調」、「實時資訊…</description>
-  </item>
-  <item>
-    <title>解決大稻埕溺斃搜救系統盲點的建議</title>
-    <link>https://sport10.org/posts/sonar-for-sar-ops.html</link>
-    <guid isPermaLink="true">https://sport10.org/posts/sonar-for-sar-ops.html</guid>
-    <pubDate>Sat, 23 May 2026 11:18:34 +0800</pubDate>
-    <category>technology</category>
-    <description>先說結論，無人載具不要只想著外銷，要想怎麼解決在本地就常常發生的問題。如果這個問題有普世性，那麼發展出來的解決方案就有更大的外銷可能。 大稻埕碼頭（即時影像），從過去的貿易港口到現…</description>
   </item>
 </channel>
 </rss>
